@@ -1,0 +1,7 @@
+{
+  "name": "TermoHygro Monitor",
+  "description": "Sistema de monitoramento e relatórios de temperatura e umidade com detecção automática de desvios.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
